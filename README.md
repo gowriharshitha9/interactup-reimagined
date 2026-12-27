@@ -3,9 +3,8 @@
 A sharp-edged, editorial React and Tailwind CSS web application built for **InteractUp**, a pan-India student and young-professional community network connecting **6,000+ members across 45+ campuses** for public speaking, live corporate audits, startup co-creation, and peer wellness circles.
 
 ## Live Demo & Media Archive
-- **Live Vercel Deployment:** `https://interactup-reimagined-zeta.vercel.app` *(update with your exact Vercel URL after deployment)*
-- **Google Drive Demo & Asset Folder:** `https://drive.google.com/drive/folders/YOUR_DRIVE_FOLDER_ID` *(paste your Google Drive link here)*
-
+- **Live Vercel Deployment:** `https://interactup-reimagined-zeta.vercel.app` 
+- **Google Drive Demo & Asset Folder:** `https://drive.google.com/file/d/1ahKPUqA9SHrTM9ND9CZfbIxthOemc8Mh/view?usp=sharing` 
 ---
 
 ## Core Modules & Interactive Features
